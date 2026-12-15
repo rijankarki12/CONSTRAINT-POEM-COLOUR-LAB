@@ -60,8 +60,7 @@ st.markdown(
 st.title("🎨 Constraint Poem & Colour Lab")
 st.caption("FGCT6020 | Creative constraints, prompt steering and cross-modal translation with AI")
 
-# 
------- setup
+# ------ setup
 MODELS = [
     m.strip()
     for m in os.environ.get("GEMINI_MODELS", "gemini-3.5-flash-lite,gemini-3.5-flash").split(",")
@@ -112,8 +111,7 @@ with st.sidebar:
         )
 
 
-# 
----------helpers
+# --------- helpers
 def build_prompt(user_input, persona, constraint):
     return (
         f"Input thought: {user_input.strip()}\n"
@@ -226,8 +224,7 @@ def render_result(title, res, constraint, key):
         st.info(f"**Design rationale:** {res['rationale']}")
 
 
-# 
--------- shared input
+# -------- shared input
 with st.container(border=True):
     st.subheader("1. Creative input")
     user_input = st.text_area(
@@ -242,8 +239,7 @@ with st.container(border=True):
 seed_val = int(seed_in) if seed_in else None
 tab_single, tab_lab = st.tabs(["Single run", "Experiment lab"])
 
-# 
-------------- single run
+# ------------- single run
 with tab_single:
     temperature = st.slider(
         "Temperature (0.1 = predictable, 1.4 = experimental)", 0.1, 1.4, 0.8, 0.1
@@ -305,8 +301,7 @@ with tab_single:
             file_name="experiment_log.json", mime="application/json", key="dl_log",
         )
 
-# 
-------------- experiment lab
+# ------------- experiment lab
 with tab_lab:
     st.caption(
         "Repeats the same prompt across temperatures and measures how often the "
