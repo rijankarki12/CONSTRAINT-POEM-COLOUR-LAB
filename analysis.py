@@ -38,7 +38,8 @@ EMOTION_WORDS = {
 _WORD_RE = re.compile(r"[A-Za-z']+")
 
 
-# ---------------------------------------------------------------- text
+# 
+----------text
 def words(text):
     return _WORD_RE.findall(text)
 
@@ -104,7 +105,8 @@ def check_constraint(constraint, poem):
     return {"passed": True, "score": 1.0, "detail": "no constraint applied"}
 
 
-# -------------------------------------------------------------- colour
+# 
+------ colour
 def clean_hex(code, fallback="#888888"):
     s = str(code).strip().lstrip("#")
     if re.fullmatch(r"[0-9a-fA-F]{3}", s):
@@ -146,7 +148,8 @@ def palette_metrics(palette):
     }
 
 
-# ----------------------------------------------------------------- I/O
+# 
+--------- I/O
 def parse_model_json(text):
     """Parse model output as JSON, tolerating Markdown code fences."""
     cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", (text or "").strip())
