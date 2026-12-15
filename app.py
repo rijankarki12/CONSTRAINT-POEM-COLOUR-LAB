@@ -305,7 +305,8 @@ with tab_single:
             file_name="experiment_log.json", mime="application/json", key="dl_log",
         )
 
-# ---------------------------------------------------------- experiment lab
+# 
+------------- experiment lab
 with tab_lab:
     st.caption(
         "Repeats the same prompt across temperatures and measures how often the "
