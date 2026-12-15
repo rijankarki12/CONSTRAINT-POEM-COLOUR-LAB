@@ -4,7 +4,8 @@ Streamlit app that tests how reliably a generative model (Gemini) obeys creative
 constraints, and whether the colour palette it produces from a poem matches the
 poem's emotional tone.
 
-- **Live App:** https://constraint-poem-colour-lab-dfwctrzfu3q4jxwd95vn7c.streamlit.app/
+- **Live App:**
+https://constraint-poem-colour-lab-jvhqdacdpezgcqcv8ttxej.streamlit.app/
 - **Repository:** https://github.com/rijankarki12/CONSTRAINT-POEM-COLOUR-LAB
 
 ## Run
